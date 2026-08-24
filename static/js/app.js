@@ -1,5 +1,5 @@
 /* =========================================================
-   CineMind — AI Movie Assistant
+   CineMind - AI Movie Assistant
    Frontend logic: tabs, dark mode, chat, search, mood, compare
    ========================================================= */
 
@@ -156,7 +156,7 @@ function closeModal() {
 
 async function openMovieModal(movieId) {
   modalOverlay.classList.add("visible");
-  modalBody.innerHTML = `<div class="modal-content"><div class="loader"><div class="spinner"></div> Loading movie details…</div></div>`;
+  modalBody.innerHTML = `<div class="modal-content"><div class="loader"><div class="spinner"></div> Loading movie details...</div></div>`;
 
   try {
     const movie = await API.movie(movieId);
@@ -202,7 +202,7 @@ function renderModalBase(movie) {
 
 async function handleWhyLike(movieId) {
   const target = document.getElementById("modal-ai-result");
-  target.innerHTML = `<div class="loader"><div class="spinner"></div> CineMind is thinking…</div>`;
+  target.innerHTML = `<div class="loader"><div class="spinner"></div> CineMind is thinking...</div>`;
   try {
     const data = await API.whyLike(movieId, "");
     target.innerHTML = `
@@ -215,7 +215,7 @@ async function handleWhyLike(movieId) {
 
 async function handleFindSimilar(movieId) {
   const target = document.getElementById("modal-ai-result");
-  target.innerHTML = `<div class="loader"><div class="spinner"></div> Finding similar movies…</div>`;
+  target.innerHTML = `<div class="loader"><div class="spinner"></div> Finding similar movies...</div>`;
   try {
     const data = await API.similar(movieId);
     const grid = (data.similar_movies || []).map(movieCardHTML).join("");
@@ -246,7 +246,7 @@ function initSearchTab() {
     const query = input.value.trim();
     if (!query) return;
 
-    status.textContent = "Searching…";
+    status.textContent = "Searching...";
     status.className = "status-text";
     results.innerHTML = "";
 
@@ -290,7 +290,7 @@ function initMoodTab() {
   });
 
   async function runMoodSearch(mood) {
-    status.textContent = "Curating picks for your mood…";
+    status.textContent = "Curating picks for your mood...";
     status.className = "status-text";
     explanation.className = "ai-explanation";
     explanation.innerHTML = "";
@@ -327,7 +327,7 @@ function initCompareTab() {
 
   compareBtn.addEventListener("click", async () => {
     if (!compareState[1] || !compareState[2]) return;
-    status.textContent = "Analyzing both movies…";
+    status.textContent = "Analyzing both movies...";
     status.className = "status-text";
     result.className = "ai-explanation";
     result.innerHTML = "";

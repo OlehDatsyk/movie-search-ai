@@ -242,7 +242,7 @@ Here are candidate similar movies from a movie database:
 
 Pick the best 5 from the list (do not invent new titles) and, for each, write ONE
 short sentence explaining specifically why a fan of {source_movie['title']} would
-like it. Format as a Markdown bullet list: **Title (Year)** — reason."""
+like it. Format as a Markdown bullet list: **Title (Year)** - reason."""
     return simple_completion(prompt)
 
 
@@ -259,7 +259,7 @@ Candidate movies:
 
 Write a short, warm 2-3 sentence intro connecting their mood to this kind of movie,
 then pick the top 4 picks from the list and give a one-line reason each as a Markdown
-bullet list: **Title (Year)** — reason. Do not invent movies not in the list."""
+bullet list: **Title (Year)** - reason. Do not invent movies not in the list."""
     return simple_completion(prompt)
 
 
