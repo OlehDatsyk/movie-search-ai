@@ -1,5 +1,9 @@
 # 🎬 CineMind - AI Movie Assistant (V3)
 
+> **Live demo:** [movie-search-ai-iqy9.onrender.com](https://movie-search-ai-iqy9.onrender.com) · **Repository:** [OlehDatsyk/movie-search-ai](https://github.com/OlehDatsyk/movie-search-ai)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 CineMind is a full-stack **AI-powered movie assistant** built with **Python, Flask, the TMDb API, and an AI model (OpenAI or Claude)**. It can search movies, chat with you conversationally, recommend films, explain *why* you'd like a movie, compare two movies side-by-side, suggest similar titles, and recommend movies based on your mood - all wrapped in a responsive, dark-mode-friendly chat-style interface.
 
 This README assumes **zero prior experience**. If the only thing you have installed is Visual Studio Code, you will still be able to follow this guide from start to finish.
