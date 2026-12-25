@@ -573,8 +573,11 @@ Flask app.py  ──────────────►  services/tmdb_servi
 
 ## 20. License & Credits
 
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
+
 - Movie data provided by **[TMDb](https://www.themoviedb.org/)**. This product uses the TMDb API but is not endorsed or certified by TMDb.
 - AI responses powered by **OpenAI** or **Anthropic (Claude)**, depending on your configuration.
 - Built as an educational, production-quality reference project - feel free to modify and extend it.
 
 Enjoy CineMind! 🍿
+
